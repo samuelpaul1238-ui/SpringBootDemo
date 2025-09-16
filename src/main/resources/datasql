@@ -1,0 +1,6 @@
+insert into employee (name, location, shift, hobbies) values ('Batman', 'Gotham City', 'Night', ARRAY ['Crime Patrol', 'Racing', 'Sky Diving']);
+insert into employee (name, location, shift, hobbies) values  ('Bruce Wayne', 'Gotham City', 'Day', ARRAY ['Coding', 'Shopping', 'Invention']);
+insert into employee (name, location, shift, hobbies) values ('SuperMan', 'Manhattan', 'Night', ARRAY ['Crime Patrol', 'Flying', 'Shooting Lasers']);
+insert into employee (name, location, shift, hobbies) values ('Clarke Kent', 'Manhattan', 'Day', ARRAY ['Crime Investigation', 'Reading crime novels']);
+insert into employee (name, location, shift, hobbies) values  ('Joker', 'Arkham Asylum', 'Day', ARRAY ['Fee collection', 'One sided negotiations']);
+insert into employee (name, location, shift, hobbies) values ('Penguin', 'Gotham City', 'Day', ARRAY ['Dressing sharp']);
